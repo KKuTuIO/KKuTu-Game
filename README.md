@@ -73,10 +73,3 @@ cd server && node game/cluster.js 0 1
 ```
 
 원문의 의미를 훼손하지 않는 선에서 문구를 다듬어 사용하는 것은 허용됩니다. 여러 메뉴나 페이지로 이루어진 서비스라면 모든 메뉴와 페이지에 표시해야 하며, 별도의 저작권 고지 페이지를 마련한 뒤 해당 페이지로 연결되는 링크를 제공하는 방식으로 대체할 수 있습니다.
-
-## 감사의 말
-
-- [JJoriping](http://blog.jjo.kr/): 끄투 원작자
-- [샌드박스 :: SDBX](http://cafe.naver.com/sdbx), [SWMaestro](http://www.swmaestro.kr)
-- [KKuTu Wiki](https://github.com/JJoriping/KKuTu/wiki)
-- 이 저장소에 관심을 가져 주신 모든 분
